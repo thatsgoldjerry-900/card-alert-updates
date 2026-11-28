@@ -1,0 +1,13 @@
+{
+    "addons":  {
+                   "comc-alerts@local":  {
+                                             "updates":  [
+                                                             {
+                                                                 "update_hash":  "sha256:5c2efc09f0a478c2990d0ffa718b0246c109540674ca1bd2c98ed65df5b325f6",
+                                                                 "version":  "0.3.0",
+                                                                 "update_link":  "https://raw.githubusercontent.com/thatsgoldjerry-900/card-alert-updates/main/comc-alerts-0.3.0.xpi"
+                                                             }
+                                                         ]
+                                         }
+               }
+}
