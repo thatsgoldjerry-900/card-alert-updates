@@ -3,9 +3,9 @@
                    "comc-alerts@local":  {
                                              "updates":  [
                                                              {
-                                                                 "update_hash":  "sha256:97877faa908a38120d0f64a2428172ec28b52ecdf73f8dacbdd7a33ba84b46b7",
-                                                                 "version":  "0.11.17",
-                                                                 "update_link":  "https://raw.githubusercontent.com/thatsgoldjerry-900/card-alert-updates/main/comc-alerts-0.11.17.xpi"
+                                                                 "update_hash":  "sha256:d13e807ca51782d9ea8236f7ae58b3b7300cce2b12ee8974600e14dd6b69f892",
+                                                                 "version":  "0.11.18",
+                                                                 "update_link":  "https://raw.githubusercontent.com/thatsgoldjerry-900/card-alert-updates/main/comc-alerts-0.11.18.xpi"
                                                              }
                                                          ]
                                          }
